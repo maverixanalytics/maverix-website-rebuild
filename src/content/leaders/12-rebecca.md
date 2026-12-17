@@ -4,7 +4,7 @@ name: "Rebecca Bergin"
 title: "CFO, Thoracent"
 photo: "/assets/rebecca-bergin-resized.png"
 linkedin: "https://www.linkedin.com/in/rebecca-bergin-93712812/"
-order: 11
+order: 12
 ---
 
 Rebecca Bergin is CFO of Thoracent, a Maverix company. She founded a management consulting firm assisting small businesses with corporate and financial management, and served as a Senior Asset Manager at Colony Capital and as a Vice President at regional banks analyzing financial performance and cash flow projections.
