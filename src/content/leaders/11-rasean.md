@@ -3,6 +3,7 @@ key: "rasean"
 name: "Rasean Butler"
 title: "VP, Quality"
 photo: "/assets/rasean-butler-resized.png"
+linkedin: "https://www.linkedin.com/in/rasean-hamilton-butler/"
 order: 11
 ---
 
