@@ -4,7 +4,7 @@ name: "Scott Morris, Ph.D."
 title: "Chief Science Officer, Diagnostics"
 photo: "/assets/scott-updated.png"
 linkedin: "https://www.linkedin.com/in/scott-morris-70795a50/"
-order: 12
+order: 13
 ---
 
 Scott Morris, Ph.D. is Chief Science Officer, Diagnostics at Maverix. He co-founded Cirrus Bio and served as Chief Scientific Officer of the International Genomics Consortium (IGC), leading the biospecimen core laboratory for the Cancer Genome Atlas project.

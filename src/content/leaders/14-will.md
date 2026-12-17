@@ -4,7 +4,7 @@ name: "Will Kynes, Ph.D."
 title: "Senior Director of Business Operations"
 photo: "/assets/will-resized.png"
 linkedin: "https://www.linkedin.com/in/will-kynes/"
-order: 13
+order: 14
 ---
 
 Will Kynes, Ph.D. is Senior Director of Business Operations at Maverix, where he was previously Director of Marketing and Communications. He has also served as Chief of Staff at Ajax Health and was Director of Marketing and Communications at Cortex, an Ajax company acquired by Boston Scientific.
